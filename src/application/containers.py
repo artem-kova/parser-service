@@ -2,7 +2,6 @@ from dependency_injector import containers, providers
 
 from config.config import Config
 from infrastructure.http.selenium_client import SeleniumHttpClient
-from infrastructure.parsers.html_parser import WollplatzParser
 from infrastructure.repository.wool_repository import WoolRepository
 from application.scraper_service import ScraperService
 
