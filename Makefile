@@ -2,7 +2,7 @@ help:
 	@echo "Please use \`make <target>' where <target> is one of"
 	@echo "  run           to run the service"
 	@echo "  setup         to install poetry and project dependencies"
-	@echo "  setup-dev        to install poetry and project dev dependencies"
+	@echo "  setup-dev     to install poetry and project dev dependencies"
 	@echo "  test-unit     to run unit tests"
 	@echo "  TBD test-integration  to run integration tests"
 
