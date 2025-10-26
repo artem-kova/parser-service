@@ -68,3 +68,4 @@ python3 bin/run_parser.py
 * Robust resource management (terraform structure for DB eg, RDS management)
 * Add CLI arguments for filtering by brand or product.
 * Improve logging and monitoring for large-scale scraping.
+* Improve tests (once DB is in place add integration tests)
