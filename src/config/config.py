@@ -4,15 +4,10 @@ from typing import Dict
 
 
 # @dataclass
-# class HttpClientConfig:
-#     timeout: int = int(os.environ.get("HTTP_TIMEOUT", "10"))
-#     headers: dict = None
-    
-#     def __post_init__(self):
-#         if self.headers is None:
-#             self.headers = DEFAULT_HEADERS.copy()
+class SeleniumHttpClientConfig:
+    timeout: int = int(os.environ.get("HTTP_TIMEOUT", "10"))
+    headless: bool = os.environ.get("HEADLESS", "True").lower() == 'true'
 
 @dataclass
 class Config:
-    # http_client: HttpClientConfig = HttpClientConfig()
-    pass
+    http_client: SeleniumHttpClientConfig = SeleniumHttpClientConfig()

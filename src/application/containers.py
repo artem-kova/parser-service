@@ -16,8 +16,8 @@ class Core(containers.DeclarativeContainer):
     # TODO: Singleton good for sequential scraping, consider changing later
     http_client = providers.Singleton(
         SeleniumHttpClient,
-        timeout=10,
-        headless=True  # use headless browser
+        timeout=config.provided.http_client.timeout,
+        headless=config.provided.http_client.headless
     )
     
     wool_repository = providers.Singleton(WoolRepository)
