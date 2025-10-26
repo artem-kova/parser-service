@@ -1,3 +1,4 @@
+# TODO add DB model, and add in other module alembic migrations
 # from sqlalchemy import Column, Table
 
 # wool_ball_table = Table(

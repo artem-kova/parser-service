@@ -2,7 +2,7 @@ import csv
 import os
 
 
-from typing import List
+from pathlib import Path
 from domain.wool_ball import WoolBall
 import logging
 
@@ -12,9 +12,9 @@ logger = logging.getLogger(__name__)
 class WoolRepository:
     """Repository for managing WoolBall data persistence."""
     
-    def __init__(self, data_dir: str = "/app/data"):
-        self.data_dir = data_dir
-        os.makedirs(data_dir, exist_ok=True)
+    def __init__(self, data_dir: str = "./data/"):
+        self.data_dir = Path(data_dir)
+        os.makedirs(self.data_dir, exist_ok=True)
     
     def save(self, wool_ball: WoolBall) -> None:
         """Save a WoolBall to a CSV file repository."""

@@ -1,4 +1,10 @@
 import logging
+
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parent.parent / "src"))
+
+
 from application.containers import Core
 
 logger = logging.getLogger(__name__)
@@ -12,7 +18,7 @@ def main():
     
     # Get the scraper service from container
     scraper_service = container.scraper_service()
-    
+
     # Run the scraper
     try:
         scraper_service.scrape_all_products()
@@ -23,4 +29,9 @@ def main():
 
 
 if __name__ == "__main__":
+    import logging
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s [%(levelname)s] %(name)s: %(message)s'
+    )
     main()
