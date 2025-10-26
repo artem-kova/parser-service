@@ -17,7 +17,7 @@ def valid_woolball_data():
         "price": 10.0,
         "availability": True,
         "needle_size": 3.5,
-        "composition": {"fiber": "cotton"},
+        "composition": ["fiber", "cotton"],
     }
 
 

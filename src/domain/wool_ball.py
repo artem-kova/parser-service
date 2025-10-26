@@ -18,6 +18,7 @@ class WoolBall:
     # For simplicity keeping str, consider different dtype
     composition: list | None = None
 
+    # TODO validatio dtypes as @dataclass is not enforcing by defauld
     def __post_init__(self):
         if not self._valid_wool_product():
             raise ValidationError(
