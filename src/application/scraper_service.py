@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 
 # TODO decouple parsing logic by passing self.parser and  self.url_builder
-# TODO consider using context window for session managemnet, Selenium may not close driver
+# TODO consider using context window for session managemnet
 class ScraperService:
     def __init__(self, client: HttpClient, repository: WoolRepository = None):
         self.client = client
